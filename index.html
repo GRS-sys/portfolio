@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giriraj Sharma - Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">GR</a>
+      <ul class="nav-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fas fa-moon theme-icon" id="themeIcon"></i>
+        </button>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="hero-background"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1 class="hero-title">
+          <span class="gradient-text">Giriraj Sharma</span>
+        </h1>
+        <p class="hero-subtitle">BSc.CSIT Student | IoT & AI Enthusiast | YouTuber</p>
+        <p class="hero-description">Training in Python & Data Science</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="about-content">
+        <div class="about-text">
+          <p>I am a First year BSc.CSIT student at Tribhuvan University, passionate about technology, software development and creative content creator. I explore IoT, Python, Data Science, and Web Development while building real-world projects and sharing creativity on YouTube.</p>
+          <div class="skills-grid">
+            <div class="skill-item">
+              <i class="fas fa-laptop-code skill-icon"></i>
+              <span>Web Development</span>
+            </div>
+            <div class="skill-item">
+              <i class="fab fa-python skill-icon"></i>
+              <span>Python</span>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-chart-bar skill-icon"></i>
+              <span>Data Science</span>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-plug skill-icon"></i>
+              <span>IoT</span>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-robot skill-icon"></i>
+              <span>AI</span>
+            </div>
+            <div class="skill-item">
+              <i class="fas fa-video skill-icon"></i>
+              <span>Content Creation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Projects</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card">
+          <i class="fas fa-lightbulb project-icon"></i>
+          <h3>LDR Sensor Day-Night Light System</h3>
+          <p>Simulated light detection system that automatically turns ON/OFF a light depending on brightness.</p>
+          <div class="project-tags">
+            <span class="tag">IoT</span>
+            <span class="tag">Arduino</span>
+            <span class="tag">Sensor</span>
+          </div>
+        </div>
+        <div class="project-card">
+          <i class="fas fa-fingerprint project-icon"></i>
+          <h3>Fingerprint / ID Card Attendance System</h3>
+          <p>Built a biometric system to log attendance using a fingerprint sensor.</p>
+          <div class="project-tags">
+            <span class="tag">Biometrics</span>
+            <span class="tag">IoT</span>
+            <span class="tag">System</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trainings Section -->
+  <section class="trainings">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Trainings & Workshops</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="trainings-grid">
+        <div class="training-card">
+          <i class="fas fa-check-circle training-check"></i>
+          <h3>Full Stack Web Development</h3>
+          <p>Workshop - Butwal, Rupandehi</p>
+        </div>
+        <div class="training-card">
+          <i class="fas fa-check-circle training-check"></i>
+          <h3>Python Training</h3>
+          <p>ISMT College, Butwal</p>
+        </div>
+        <div class="training-card">
+          <i class="fas fa-check-circle training-check"></i>
+          <h3>Data Science Training</h3>
+          <p>ISMT College, Butwal</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="title-underline"></div>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info-section">
+          <p class="contact-description">Let's connect and collaborate on exciting projects! Feel free to reach out through the form or social media.</p>
+          <div class="contact-links">
+            <a href="https://www.youtube.com/@BIMALLYRICS48" target="_blank" class="contact-link">
+              <div class="contact-icon youtube-icon">
+                <i class="fab fa-youtube"></i>
+              </div>
+              <div class="contact-info">
+                <h4>YouTube</h4>
+                <p>BIMAL LYRICS</p>
+              </div>
+            </a>
+            <a href="https://www.instagram.com/bimal_sharma48/" target="_blank" class="contact-link">
+              <div class="contact-icon instagram-icon">
+                <i class="fab fa-instagram"></i>
+              </div>
+              <div class="contact-info">
+                <h4>Instagram</h4>
+                <p>BIMAL SHARMA</p>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-section">
+          <form id="contactForm" class="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+              <i class="fas fa-user input-icon"></i>
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
+              <i class="fas fa-envelope input-icon"></i>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+              <i class="fas fa-tag input-icon"></i>
+            </div>
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or just say hello!" required></textarea>
+              <i class="fas fa-comment input-icon textarea-icon"></i>
+            </div>
+            <button type="submit" class="btn btn-submit">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane"></i>
+            </button>
+            <div id="formMessage" class="form-message"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 Giriraj Sharma. All rights reserved.</p>
+      <p class="footer-subtitle">Built with passion and creativity</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
